@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290">
+<rect width="1200" height="290" rx="22" fill="#fbfcff"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+ <rect x="30" y="75" width="245" height="130" rx="16" fill="#eaf3ff" stroke="#8abaff" stroke-width="2"/>
+ <text x="152" y="116" font-size="21" font-weight="700" fill="#173b6b">Input cohort</text><text x="152" y="148" font-size="16" fill="#3b5878">Patient records</text><text x="152" y="173" font-size="16" fill="#3b5878">37 dynamic + 4 static</text>
+ <rect x="335" y="75" width="245" height="130" rx="16" fill="#e8fbfc" stroke="#8bd8df" stroke-width="2"/>
+ <text x="457" y="116" font-size="21" font-weight="700" fill="#173b6b">Data pipeline</text><text x="457" y="148" font-size="16" fill="#3b5878">Parsing and preprocessing</text><text x="457" y="173" font-size="16" fill="#3b5878">Feature preparation</text>
+ <rect x="640" y="75" width="245" height="130" rx="16" fill="#f1edff" stroke="#bcaeff" stroke-width="2"/>
+ <text x="762" y="116" font-size="21" font-weight="700" fill="#173b6b">Learning stage</text><text x="762" y="148" font-size="16" fill="#3b5878">Notebook experiments</text><text x="762" y="173" font-size="16" fill="#3b5878">Model fitting</text>
+ <rect x="945" y="75" width="225" height="130" rx="16" fill="#eaf8ef" stroke="#9bd8ae" stroke-width="2"/>
+ <text x="1057" y="116" font-size="21" font-weight="700" fill="#173b6b">Outputs</text><text x="1057" y="148" font-size="16" fill="#3b5878">Predictions</text><text x="1057" y="173" font-size="16" fill="#3b5878">Evaluation &amp; plots</text>
+</g>
+<g stroke="#536fd3" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M280 140h48m-12 -10 12 10-12 10"/><path d="M585 140h48m-12 -10 12 10-12 10"/><path d="M890 140h48m-12 -10 12 10-12 10"/></g>
+<text x="600" y="255" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#496582">Conceptual architecture based on the repository's documented parsing → preprocessing → notebooks → visualisation structure</text>
+</svg>

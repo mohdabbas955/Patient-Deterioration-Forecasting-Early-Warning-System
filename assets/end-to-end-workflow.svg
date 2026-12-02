@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="340" viewBox="0 0 1500 340">
+<defs>
+ <linearGradient id="g1" x1="0" x2="1"><stop stop-color="#1769d2"/><stop offset="1" stop-color="#16a6b7"/></linearGradient>
+ <linearGradient id="g2" x1="0" x2="1"><stop stop-color="#6c55d9"/><stop offset="1" stop-color="#3c8de8"/></linearGradient>
+ <filter id="s"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#17365d" flood-opacity=".12"/></filter>
+</defs>
+<rect width="1500" height="340" rx="24" fill="#f8fbff"/>
+<text x="750" y="42" font-family="Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#102c59">END-TO-END PATIENT DETERIORATION PREDICTION WORKFLOW</text>
+<g font-family="Arial,sans-serif" text-anchor="middle" filter="url(#s)">
+ <g transform="translate(25 88)"><rect width="255" height="170" rx="18" fill="#eaf3ff" stroke="#9fc9ff" stroke-width="2"/><circle cx="127" cy="43" r="25" fill="#1769d2"/><text x="127" y="51" font-size="24" fill="white" font-weight="700">1</text><text x="127" y="91" font-size="20" fill="#102c59" font-weight="700">Clinical data</text><text x="127" y="121" font-size="16" fill="#365477">PhysioNet 2012</text><text x="127" y="145" font-size="16" fill="#365477">first 48 hours</text></g>
+ <g transform="translate(325 88)"><rect width="255" height="170" rx="18" fill="#e8fbfc" stroke="#8bd8df" stroke-width="2"/><circle cx="127" cy="43" r="25" fill="#1399aa"/><text x="127" y="51" font-size="24" fill="white" font-weight="700">2</text><text x="127" y="91" font-size="20" fill="#102c59" font-weight="700">Data parsing</text><text x="127" y="121" font-size="16" fill="#365477">Irregular observations</text><text x="127" y="145" font-size="16" fill="#365477">to structured records</text></g>
+ <g transform="translate(625 88)"><rect width="255" height="170" rx="18" fill="#f1edff" stroke="#c3b5ff" stroke-width="2"/><circle cx="127" cy="43" r="25" fill="#7056d9"/><text x="127" y="51" font-size="24" fill="white" font-weight="700">3</text><text x="127" y="91" font-size="20" fill="#102c59" font-weight="700">Preprocessing</text><text x="127" y="121" font-size="16" fill="#365477">Cleaning &amp; preparation</text><text x="127" y="145" font-size="16" fill="#365477">feature representation</text></g>
+ <g transform="translate(925 88)"><rect width="255" height="170" rx="18" fill="#fff5e9" stroke="#ffd19a" stroke-width="2"/><circle cx="127" cy="43" r="25" fill="#dc8a26"/><text x="127" y="51" font-size="24" fill="white" font-weight="700">4</text><text x="127" y="91" font-size="20" fill="#102c59" font-weight="700">Model development</text><text x="127" y="121" font-size="16" fill="#365477">Train predictive models</text><text x="127" y="145" font-size="16" fill="#365477">on patient-level data</text></g>
+ <g transform="translate(1225 88)"><rect width="250" height="170" rx="18" fill="#eaf8ef" stroke="#a7dfba" stroke-width="2"/><circle cx="125" cy="43" r="25" fill="#239b61"/><text x="125" y="51" font-size="24" fill="white" font-weight="700">5</text><text x="125" y="91" font-size="20" fill="#102c59" font-weight="700">Evaluation</text><text x="125" y="121" font-size="16" fill="#365477">Compare predictions</text><text x="125" y="145" font-size="16" fill="#365477">and visualise results</text></g>
+</g>
+<g stroke="url(#g2)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M285 173h28m-10 -10 10 10-10 10"/><path d="M585 173h28m-10 -10 10 10-10 10"/><path d="M885 173h28m-10 -10 10 10-10 10"/><path d="M1185 173h28m-10 -10 10 10-10 10"/>
+</g>
+<text x="750" y="303" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#496582">Raw observations → structured time series → model-ready features → patient-level outcome prediction</text>
+</svg>
