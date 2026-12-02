@@ -226,10 +226,6 @@ Important limitations include:
 - A predicted risk score is not a clinical diagnosis or a causal explanation.
 - Any future clinical deployment would require independent validation, calibration, bias assessment, workflow evaluation, privacy and security review, and appropriate regulatory oversight.
 
-## 11. Acknowledgement and Attribution
-
-This project is based on the public repository [Thosam1/PhysioNet-ICU-Mortality-Prediction](https://github.com/Thosam1/PhysioNet-ICU-Mortality-Prediction) and the PhysioNet 2012 Challenge dataset. Retain the original author's attribution and the original MIT licence when reusing or modifying the source code. This README and its visual assets are a presentation/documentation layer; they do not imply that the underlying implementation was independently developed from scratch.
-
 ---
 
 <div align="center">
